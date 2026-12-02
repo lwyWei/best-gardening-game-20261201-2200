@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunny Acres — a gardening game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1d3a17; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+         font-family: sans-serif; color: #fff8e7; }
+  #wrap { position: relative; }
+  canvas { display: block; width: 1280px; height: 720px; max-width: 98vw; max-height: 92vh;
+           background: #aee3ff; border-radius: 8px; cursor: pointer; }
+  #mute { position: absolute; bottom: 8px; right: 8px; background: rgba(46,93,35,.85); color: #fff8e7;
+          border: 1px solid #fff8e7; border-radius: 8px; padding: 4px 10px; cursor: pointer;
+          font-size: 13px; }
+  #foot { margin-top: 6px; font-size: 13px; opacity: .85; text-align: center; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <button id="mute">🔊 Sound on</button>
+</div>
+<div id="foot">Sunny Acres — plant, water, harvest. 1 plant · 2 water · 3 harvest · 4 tend · Space ends the day · Enter sells.</div>
+<script type="module" src="./src/garden-main.js"></script>
+</body>
+</html>
